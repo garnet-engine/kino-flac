@@ -1,0 +1,7 @@
+name: kino-flac
+version: 0.1.0
+description: Pure-Crystal RFC 9639 FLAC lossless audio encoder and streaming IO decoder
+crystal: ">= 1.19.1"
+license: MIT
+authors:
+  - Stephen Belanger <admin@stephenbelanger.com>
