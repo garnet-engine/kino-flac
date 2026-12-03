@@ -163,7 +163,7 @@ module Kino::FLAC
       if @buf_pos >= @buf_len
         @buf_len = @io.read(@buf)
         @buf_pos = 0
-        return nil if @buf_len == 0
+        return if @buf_len == 0
       end
       b = @buf.unsafe_fetch(@buf_pos)
       @buf_pos += 1
